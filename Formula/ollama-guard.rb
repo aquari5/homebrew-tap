@@ -1,7 +1,6 @@
 class OllamaGuard < Formula
   desc "API keys, quotas and usage stats for Ollama"
   homepage "https://github.com/aquari5/ollama-guard"
-  version "0.3.0"
   license "MIT"
 
   on_macos do
