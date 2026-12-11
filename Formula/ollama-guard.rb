@@ -5,23 +5,23 @@ class OllamaGuard < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/aquari5/ollama-guard/releases/download/v0.3.0/ollama-guard_darwin_arm64.tar.gz"
-      sha256 "097e67ac935110ca393f30f91a5dd904cb6573e5527245a2f788cebd2453ae38"
+      url "https://github.com/aquari5/ollama-guard/releases/download/v0.4.0/ollama-guard_darwin_arm64.tar.gz"
+      sha256 "cd75f4ea5943adee1f0e6fa863216afe6f58097f4e6de535cb3a029fa31e2194"
     end
     on_intel do
-      url "https://github.com/aquari5/ollama-guard/releases/download/v0.3.0/ollama-guard_darwin_amd64.tar.gz"
-      sha256 "a2d4840b7efe8f8e4d28aee42fe062730f4db200d555b9c9a2c50c103d5e7650"
+      url "https://github.com/aquari5/ollama-guard/releases/download/v0.4.0/ollama-guard_darwin_amd64.tar.gz"
+      sha256 "5a8d778bcf07242d27d8e49a2ffefcf9ad179ef77568cb18adef4149ff6a64fb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aquari5/ollama-guard/releases/download/v0.3.0/ollama-guard_linux_arm64.tar.gz"
-      sha256 "70c1f78ea5f788acc298e777c5d186f713155810d4f7d6b07b4c42cd2db283e3"
+      url "https://github.com/aquari5/ollama-guard/releases/download/v0.4.0/ollama-guard_linux_arm64.tar.gz"
+      sha256 "4de7aa931198fa1429b5279fad82845fb6b39c74252f663e1fa2836b66707d3f"
     end
     on_intel do
-      url "https://github.com/aquari5/ollama-guard/releases/download/v0.3.0/ollama-guard_linux_amd64.tar.gz"
-      sha256 "441b159b1ac52485a0f53c179772a98c5379965ff9642ab68562c5b3add912f4"
+      url "https://github.com/aquari5/ollama-guard/releases/download/v0.4.0/ollama-guard_linux_amd64.tar.gz"
+      sha256 "b385d2ef42d11b06780d507833f09b0facac52acb5522371da20fc01f0d091fb"
     end
   end
 
